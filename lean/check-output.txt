@@ -1,0 +1,38 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+TwoRegimeGeometry.lean
+'TwoRegimeGeometry.premarked_surplus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.marked_surplus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.linear_slope_memory_surplus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.premarked_case1_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.marked_case1_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.carry_minus_one_z_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.split_class_case1_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.square_defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.cubic_taylor_unified_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.quadratic_sproxy_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.premarked_case2_surplus_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.marked_case2_strict_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.linear_slope_case2_strict_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.heterogeneous_case2_H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.memory_safety_case2_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.linear_fractional_endpoint_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.marked_affine_endpoint_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRegimeGeometry.two_regime_tent_vertex_consistency' does not depend on any axioms
+'TwoRegimeGeometry.split_class_floor_strict_improvement' does not depend on any axioms
+'TwoRegimeGeometry.all_47_tiers_split_class_memory_and_geometry' does not depend on any axioms
+'TwoRegimeGeometry.marked_memory_two_regime_split_class' does not depend on any axioms
+'TwoRegimeGeometry.cubic_slope_envelope_and_xdagger_dominance' does not depend on any axioms
+'TwoRegimeGeometry.selector_nowrap_and_chord_geometry' does not depend on any axioms
+
+ExactLogBounds.lean
+'ExactLogBounds.oddLcm24_divisible' does not depend on any axioms
+'ExactLogBounds.enclosures_well_formed' does not depend on any axioms
+'ExactLogBounds.cnat_monotone_transfer' depends on axioms: [propext]
+'ExactLogBounds.c4c_monotone_transfer' depends on axioms: [propext]
+'ExactLogBounds.certify_C4c_bounds' does not depend on any axioms
+'ExactLogBounds.certify_Cnat_bounds' does not depend on any axioms
+'ExactLogBounds.sharpness_12_dec_bounds' does not depend on any axioms
+'ExactLogBounds.beats_prior_records_and_continuum_ceiling' does not depend on any axioms
+
+All selected deductions checked.
